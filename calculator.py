@@ -1,7 +1,11 @@
 
 def calculate_discount(price, customer_type):
     if customer_type == "member":
+<<<<<<< HEAD
         return return price * 0.25
+=======
+        return price * 0.30
+>>>>>>> discount-30
 
     return price * 0.10
 
